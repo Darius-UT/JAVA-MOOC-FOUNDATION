@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class MainProgram {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        PaymentCard paulCard = new PaymentCard(20);
+        PaymentCard mattCard = new PaymentCard(30);
+
+        // first phase
+        paulCard.eatHeartily();
+        mattCard.eatAffordably();
+
+        System.out.println("Paul: " + paulCard);
+        System.out.println("Matt: " + mattCard);
+
+        // Another phase
+        paulCard.addMoney(20);
+        mattCard.eatHeartily();
+
+        System.out.println("Paul: " + paulCard);
+        System.out.println("Matt: " + mattCard);
+
+        // third phase
+        paulCard.eatAffordably();
+        paulCard.eatAffordably();
+        mattCard.addMoney(50);
+
+        System.out.println("Paul: " + paulCard);
+        System.out.println("Matt: " + mattCard);
+    }
+}
